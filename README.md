@@ -1,5 +1,7 @@
 # DeepLOB Project — FI-2010 Reproduction + Optiver Transfer Learning
 
+Repository link: https://github.com/Anchor-bkl/CS289-DeepLOB
+
 This repository contains a **cluster-oriented, report-style DeepLOB project** with two linked workflows:
 
 1. **FI-2010 main workflow**  
